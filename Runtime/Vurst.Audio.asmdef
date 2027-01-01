@@ -1,0 +1,7 @@
+{
+  "name": "Vurst.Audio",
+  "rootNamespace": "Vurst.Audio",
+  "references": [
+    "Vurst.PluginSdk"
+  ]
+}

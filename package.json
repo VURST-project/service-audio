@@ -1,0 +1,14 @@
+{
+  "name": "com.vurst.service-audio",
+  "version": "0.1.0-preview.1",
+  "displayName": "VURST Audio Service",
+  "description": "Local microphone level driver and customizable audio pipeline.",
+  "unity": "6000.0",
+  "dependencies": {
+    "com.vurst.plugin-sdk": "0.1.0-preview.1",
+    "com.unity.modules.audio": "1.0.0"
+  },
+  "author": {
+    "name": "VURST Project"
+  }
+}
